@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/local-covers-time-averages. This repository is kept as a read-only archive.
+
 # The optimal exponent of uniform local covers and finite certificates for time averages
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
